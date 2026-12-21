@@ -125,6 +125,7 @@ to_uninstall:
   - product_cost_plan_process:8.0
   - production_process:8.0
   - account_move_line_related:8.2 # Deprecated at 8.2. Replaced by account
+  - sale_processing2confirmed:8.2 # Deprecated at 8.2. Replaced by sale_draft
 
 # TODO: Add to uninstall to upgrades to v6.4
 #  - account_invoice_prevent_duplicates
